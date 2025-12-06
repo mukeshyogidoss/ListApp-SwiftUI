@@ -12,7 +12,8 @@ struct ContentView: View {
         .init(name: "Mukesh", hobby: "Coding", hobbyImage: "display"),
         .init(name: "Manoj", hobby: "CA", hobbyImage: "book.circle"),
         .init(name: "Kowsalya", hobby: "Cooking", hobbyImage: "frying.pan"),
-        .init(name: "Doss", hobby: "Paper", hobbyImage: "receipt")
+        .init(name: "Doss", hobby: "Paper", hobbyImage: "receipt"),
+        .init(name: "Anvi", hobby: "Playing", hobbyImage: "gamecontroller")
     ]
     var body: some View {
         List{
